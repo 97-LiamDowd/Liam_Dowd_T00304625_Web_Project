@@ -12,12 +12,10 @@ body{
 }
 
 header{
-    text-align: center; 
+    display: flex;
+    flex-direction: row;
+    align-items: center;
     border-bottom: solid, 5px;  
-}
-
-header nav{
-    padding-bottom: 10px;
 }
 
 header nav a{
