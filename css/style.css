@@ -1,3 +1,4 @@
+/*Main Containers*/
 body{
     margin: 0%;
     background-color: #A30000;
@@ -7,24 +8,18 @@ body{
     margin: 0%;
 }
 
-#box{
-    text-align: center;
-}
-
+/*Header Styling Start*/
 header{
-    text-align: center; 
+    display: flex;
+    flex-direction: row;
+    align-items: center;
     border-bottom: solid, 5px;  
 }
 
-header nav{
-    padding-bottom: 10px;
+ul{
+  list-style-type: none;
 }
-
-header nav a{
-    padding-left: 20px;
-    padding-right: 20px;
-
-}
+/*Header Styling End*/
 
 main{
     background-color: grey;
