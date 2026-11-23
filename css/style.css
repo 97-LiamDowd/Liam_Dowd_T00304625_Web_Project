@@ -1,10 +1,49 @@
 /*Main Containers*/
+html{
+    font-size: 100%;
+}
 
+body{
+    margin: 0%;
+    background-color: grey;
+    font-size: 1rem;
+}
 /*Header Styling Start*/
+header{
+    background-color: red;
+    text-align: center;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    height: 6em;
+}
+
+header h1{
+    font-size: 2.5rem;
+    margin: 0.2em;
+}
+
+header nav a{
+    padding-left: 1em;
+    padding-right: 1em;
+    text-decoration: none;
+    color: black;
+}
 /*Header Styling End*/
 
 /*Main Styling Start*/
 /*Main Styling Start*/
 
 /*Footer Styling Start*/
+footer{
+    background-color: red;
+    text-align: center;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    height: 4em;
+}
+
+footer a{
+    text-decoration: none;
+    color: black;
+}
 /*Footer Styling End*/
