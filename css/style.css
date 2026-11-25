@@ -31,37 +31,6 @@ header nav a{
 /*Header Styling End*/
 
 /*Main Styling Start*/
-    main section{
-        text-align: center;
-        margin-bottom: 5%;
-        width: 75em;
-        margin-left: auto;
-        margin-right: auto;
-        align-items: center;
-    }
-
-    main section div{
-        text-align: center;
-        border: black solid 0.3em;
-        width: 75em;
-        margin-left: auto;
-        margin-right: auto;
-        height: 14.2em;
-        background-color: white;
-    }
-    main section div p{
-        margin-top: 0%;
-        padding: 2%;
-    }
-
-    main section div h3{
-        margin-top: 1%;
-        margin-bottom: 0%;
-    }
-
-    main section div img{
-        border-right: black solid 0.3em;
-    }
 
 /*Main Styling Start*/
 
