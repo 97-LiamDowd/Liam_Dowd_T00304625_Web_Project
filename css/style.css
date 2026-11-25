@@ -31,6 +31,19 @@ header nav a{
 /*Header Styling End*/
 
 /*Main Styling Start*/
+    main section{
+        text-align: center;
+        margin-bottom: 5%;
+    }
+
+    main section div{
+        border: black solid 5px;
+        height: 14.3em;
+    }
+
+    main section div img{
+        border: black solid 5px;
+    }
 /*Main Styling Start*/
 
 /*Footer Styling Start*/
@@ -39,7 +52,6 @@ footer{
     text-align: center;
     border-top: 1px solid black;
     border-bottom: 1px solid black;
-    height: 4em;
 }
 
 footer a{
