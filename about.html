@@ -8,6 +8,17 @@
         <meta name="keywords" content="anime, review, news, studio, manga">
         <meta name="description" content="A website for anime and manga fans looking for reviews and news.">
         <link rel="stylesheet" href="css\style.css">
+
+        <style>
+            main{
+                margin: 3%;
+            }
+
+            a{
+                text-decoration: none;
+                color: black;
+            }
+        </style>
     </head>
     <body>
         <header>
@@ -18,10 +29,47 @@
         </header>
         
         <main>
+            <form method="get" action="mailto: liam.jonathan.dowd@gmail.com">
+                <fieldset>
+                    <Legend><h2>Fill out a from and send a comment!</h2></Legend>
+                        <label>Name:</label><br>
+                        <input type="text" name="name" size="20" maxlength="20"><br>
+
+                        <label>Age:</label><br>
+                        <input type="text" name="age" size="20" maxlength="20"><br>
+
+                        <label>Country:</label><br>
+                        <input type="text" name="country" size="20" maxlength="20"><br>
+
+                        <label>Comment:</label><br>
+                        <textarea name="comment" rows="5" cols="60">Enter a comment!</textarea><br>
+
+                        <input name="Submit" type="submit">
+                        <input name="startover" type="reset">
+                </fieldset>
+            </form>
+
+            <h2 style="margin-left: 3%;">Sitemap: </h2>
+            <ul>
+                <li style="list-style-type: none;">Animay-be</li>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="anime.html">Anime</a></li>
+                    <li><a href="manga.html">Manga</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </ul>
         </main>
 
         <footer>
-            <p>Email: Liamdowd909@gmail.com | Phone: 0871234567<br>&copy;Copyrighted | <a href="about.html">About</a> | <a href="index.html">Back to Top</a></p>
+            <section style="float: left;">
+                <p><a href="about.html">About</a> | <a href="#">Back to Top</a> | <a href="index.html">Home</a></p>
+            </section>
+            <section style="float: right;">
+                <p><a href="mailto:liamdowd909@gmail.com">Email: Liamdowd909@gmail.com </a>| &copy;Animay-be</p>
+            </section>
+            <div style="clear: both;"></div>
         </footer>
     </body>
 </html>

@@ -68,6 +68,8 @@ main section{
 
 .main_image{
     border-right: 0.25em solid black;
+    height: 100%;
+    width: auto;
 }
 
 .logo_image{
