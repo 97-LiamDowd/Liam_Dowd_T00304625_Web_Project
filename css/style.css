@@ -74,6 +74,61 @@ main section{
     border-radius: 10%;
 }
 
+.newsheader{
+    border-bottom: 0.125em solid black;
+    border-top: 0.25em solid black;
+    background-color: red;
+}
+
+.news{
+    width: 60%;
+    border-bottom: 0.25em solid black;
+    border-right: 0.25em solid black;
+    border-radius: 1%;
+    background-color: white;
+}
+
+.news h3{
+    text-align: center;
+    margin-left: 2%;
+    margin-right: 2%;
+}
+
+.news p{
+    text-align: justify;
+    margin-left: 3%;
+    margin-right: 3%;
+}
+
+.trendingnews{
+    width: 30%;
+    border-bottom: 0.25em solid black;
+    border-left: 0.25em solid black;
+    border-radius: 1%;
+    background-color: white;
+}
+
+.trendingnews h3{
+    text-align: center;
+    margin-left: 2%;
+    margin-right: 2%;
+}
+
+.trendingnews p{
+    text-align: justify;
+    margin-left: 3%;
+    margin-right: 3%;
+}
+
+.mainnewsimage{
+    width: 100%;
+    border-top: 0.125em solid black;
+    border-bottom: 0.25em solid black;
+}
+
+.subsection{
+    margin-bottom: 10%;
+}
 /*Main Styling Start*/
 
 /*Footer Styling Start*/
