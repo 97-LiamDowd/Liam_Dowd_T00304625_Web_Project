@@ -11,12 +11,32 @@
 
         <style>
             main{
-                margin: 3%;
+                margin: 2.5%;
             }
 
             a{
                 text-decoration: none;
                 color: black;
+            }
+
+            table{
+                border: solid black 5px;
+            }
+
+            th{
+                border: solid black 5px;
+            }
+
+            td{
+                border: solid black 5px;
+            }
+
+            form{
+                margin-right: 18%;
+            }
+
+            table{
+                margin-right: 22%;
             }
         </style>
     </head>
@@ -29,7 +49,7 @@
         </header>
         
         <main>
-            <form method="get" action="mailto: liam.jonathan.dowd@gmail.com">
+            <form style="float: left;" method="get" action="mailto: liam.jonathan.dowd@gmail.com">
                 <fieldset>
                     <Legend><h2>Fill out a from and send a comment!</h2></Legend>
                         <label>Name:</label><br>
@@ -49,17 +69,56 @@
                 </fieldset>
             </form>
 
-            <h2 style="margin-left: 3%;">Sitemap: </h2>
-            <ul>
-                <li style="list-style-type: none;">Animay-be</li>
+            <table style="float:left; border-collapse: collapse;">
+                <thead>
+                    <tr>
+                        <th colspan="3">Schedule List:<br>In order of next to watch</th>
+                    </tr>
+                     <tr>
+                        <th>Title</th>
+                        <th>Episodes</th>
+                        <th>Seasons</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Black CLover</td>
+                        <td>178</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>The Apothecary Diaries</td>
+                        <td>48</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Witch Hat Atelier</td>
+                        <td>13</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>Tokyo Revengers</td>
+                        <td>50</td>
+                        <td>3</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <section style="float: left;">
+                <h2 style="margin-left: 3%;">Sitemap: </h2>
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="anime.html">Anime</a></li>
-                    <li><a href="manga.html">Manga</a></li>
-                    <li><a href="news.html">News</a></li>
-                    <li><a href="about.html">About</a></li>
+                    <li style="list-style-type: none;">Animay-be</li>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="anime.html">Anime</a></li>
+                        <li><a href="manga.html">Manga</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
                 </ul>
-            </ul>
+            </section>
+
+            <div style="clear: both;"></div>
         </main>
 
         <footer>
