@@ -1,4 +1,4 @@
-/*Main Containers*/
+/*Main Containers starts*/
 html{
     font-size: 100%;
 }
@@ -9,6 +9,8 @@ body{
     font-size: 1rem;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
+/*Main Containers styping ends*/
+
 /*Header Styling Start*/
 header{
     background-color: red;
@@ -32,16 +34,10 @@ header nav a{
 /*Header Styling End*/
 
 /*Main Styling Start*/
-
-.welcome{
+/*pages index-anime-manga styling start*/
+.intro{
     text-align: center;
     margin: 5%;
-}
-
-main section{
-    text-align: center;
-    margin-bottom: 2%;
-
 }
 
 .links a{
@@ -52,14 +48,19 @@ main section{
     margin: 5%;
 }
 
+.feat{
+    text-align: center;
+}
+
 .review{
     width: 45%;
     height: 14.25em;
-    margin-left: 1.5%;
-    margin-right: 1.5%;
+    margin-left: 2%;
+    margin-right: 2%;
     border: 0.25em solid black;
     border-radius: 1%;
     background-color: white;
+    margin-bottom: 2%;
 }
 
 #scroll{
@@ -85,6 +86,9 @@ main section{
 .logo_image{
     border-radius: 10%;
 }
+/*pages index-anime-manga styling End*/
+
+/*news styling start*/
 
 .newsheader{
     border-bottom: 0.125em solid black;
@@ -94,6 +98,7 @@ main section{
 
 .news{
     width: 60%;
+    margin-top: 5%;
     border-bottom: 0.25em solid black;
     border-right: 0.25em solid black;
     border-radius: 1%;
@@ -114,6 +119,7 @@ main section{
 
 .trendingnews{
     width: 30%;
+    margin-top: 5%;
     border-bottom: 0.25em solid black;
     border-left: 0.25em solid black;
     border-radius: 1%;
@@ -141,7 +147,27 @@ main section{
 .subsection{
     margin-bottom: 10%;
 }
-/*Main Styling Start*/
+/*news styling End*/
+
+/*about styling Start*/
+table{
+    border: solid black 5px;
+    margin-right: 22%;
+}
+
+th{
+    border: solid black 5px;
+}
+
+td{
+    border: solid black 5px;
+}
+
+form{
+    margin-right: 18%;
+}
+/*about styling End*/
+/*Main Styling End*/
 
 /*Footer Styling Start*/
 footer{
