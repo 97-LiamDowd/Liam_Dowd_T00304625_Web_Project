@@ -37,7 +37,7 @@ header nav a{
 /*pages index-anime-manga styling start*/
 .intro{
     text-align: center;
-    margin: 5%;
+    margin: 2%;
 }
 
 .links a{
@@ -63,7 +63,7 @@ header nav a{
     margin-bottom: 2%;
 }
 
-#scroll{
+.scroll{
     height: 14.25em;
     overflow: auto;
 }
